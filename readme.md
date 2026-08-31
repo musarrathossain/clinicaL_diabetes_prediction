@@ -35,4 +35,3 @@ To replicate this study, ensure you have Python installed, then:
    pip install -r requirements.txt
 3. Run the Jupyter notebook:
    jupyter notebook Diabetes_Prediction_Pipeline.ipynb
-4. 
